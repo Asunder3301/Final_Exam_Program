@@ -2,7 +2,7 @@
 //CISP 1010-W01
 //Final Exam Program
 //9 December 2025
-//Description: 
+//Description: This program output a menu: option 1 prints the values read from the file onto the console, option 2 prints only the even numbers, option 3 prints the average of the values, and option 4 quits the program and writes the sorted array onto and output file.
 #include <iostream>
 #include <fstream>
 #include <iomanip>
